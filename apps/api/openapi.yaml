@@ -1,0 +1,10 @@
+openapi: 3.1.0
+info: { title: HUbVagas API, version: 0.1.0 }
+paths:
+  /health:
+    get:
+      responses: {'200': { description: API disponível }}
+  /api/triage:
+    post:
+      summary: Sugestão não vinculante de triagem
+      responses: {'503': { description: Provedor ainda não configurado }}

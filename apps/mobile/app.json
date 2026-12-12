@@ -1,0 +1,1 @@
+{"expo":{"name":"HUbVagas","slug":"hubvagas","scheme":"hubvagas","plugins":["expo-router"],"ios":{"supportsTablet":true},"android":{"package":"br.com.hubvagas.app"},"web":{"bundler":"metro"}}}

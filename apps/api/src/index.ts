@@ -1,0 +1,1 @@
+import express from 'express';const app=express();app.use(express.json());app.get('/health',(_req,res)=>res.json({status:'ok'}));app.post('/api/triage',(_req,res)=>res.status(503).json({error:'Provedor de IA não configurado. Nenhuma decisão automática é tomada.'}));app.listen(Number(process.env.PORT??4000),()=>console.info('API HUbVagas disponível'));
